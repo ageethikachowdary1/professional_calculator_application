@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Coverage / test artifacts
+.coverage
+htmlcov/
+.coverage.*
+
+# OS / editor
+.DS_Store
+.vscode/
